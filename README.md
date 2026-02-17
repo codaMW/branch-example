@@ -1,0 +1,5 @@
+Ingegnere del software specializzato nello sviluppo web full-stack con solida esperienza in JavaScript e Python. Esperto nella creazione di API RESTful e GraphQL scalabili, nella progettazione di architetture pulite e nella fornitura di codice manutenibile e di alta qualità.
+
+Ho esperienza pratica nello sviluppo di sistemi backend con Node.js, Express, Django e Flask, lavorando con database relazionali e non relazionali. Mi concentro sulla scrittura di codice pulito e testabile, seguendo i principi SOLID e le best practice dell'architettura software.
+
+Appassionato di risolvere problemi del mondo reale attraverso la tecnologia, mi piace progettare sistemi efficienti, ottimizzare le prestazioni e migliorare costantemente la qualità del codice. Mi impegno nell'apprendimento continuo, nella collaborazione e nella fornitura di soluzioni affidabili che creano un impatto misurabile.
