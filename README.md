@@ -1,5 +1,6 @@
-Software Engineer specializing in full-stack web development with strong experience in JavaScript and Python. Skilled in building scalable RESTful and GraphQL APIs, designing clean architectures, and delivering maintainable, high-quality code.
+**Unjiniyela weSoftware** ogxile kuphuhliso lwewebhu ye-full-stack onamava aqinileyo kwi **JavaScript** ne **Python**. Unobuchule bokwakha ii-API ezikalekayo ze-RESTful ne-GraphQL, ukuyila i-architecture ecocekileyo, nokuhambisa ikhowudi egcinakalayo nenomgangatho ophezulu.
 
-I have hands-on experience developing backend systems with Node.js, Express, Django, and Flask, working with both relational and non-relational databases. I focus on writing clean, testable code following SOLID principles and best practices in software architecture.
+Ndine-mava asebenzayo ekuphuhliseni iinkqubo ze-backend ndisebenzisa i-Node.js, Express, Django, ne-Flask, ndisebenza nee-database ezihambelana ne-relational kunye ne-non-relational. Ndijolise ekubhaleni ikhowudi ecocekileyo nenokuvavanywa, ndilandela imigaqo ye-SOLID kunye neendlela ezisemgangathweni kwi-software architecture.
 
-Passionate about solving real-world problems through technology, I enjoy designing efficient systems, optimizing performance, and continuously improving code quality. I am committed to continuous learning, collaboration, and delivering reliable solutions that create measurable impact.
+Ndikhuthazwa kukusombulula iingxaki zobomi bokwenyani ngetekhnoloji, ndiyakonwabela ukuyila iinkqubo ezisebenzayo, ukuphucula ukusebenza (performance), kunye nokuphucula umgangatho wekhowudi ngokuqhubekayo. Ndizinikele ekufundeni ngokuqhubekayo, ekusebenzisaneni nabanye, nasekuhambiseni izisombululo ezithembekileyo ezivelisa impembelelo enokulinganiswa.
+
